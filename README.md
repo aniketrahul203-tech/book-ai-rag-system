@@ -133,11 +133,3 @@ python manage.py runserver
 
 ## 📸 Screenshots
 
-### 📖 Dashboard
-![Dashboard](screenshots/dashboard.png)
-
-### 💬 Chat Interface
-![Chat](screenshots/chat.png)
-
-### 📊 Book Insights
-![Insights](screenshots/insights.png)
